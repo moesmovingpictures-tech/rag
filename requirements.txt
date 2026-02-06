@@ -1,0 +1,13 @@
+# Core dependencies - kept minimal for 2GB server
+
+# OpenAI API for embeddings
+openai>=1.0.0
+
+# Supabase Python client
+supabase>=2.0.0
+
+# Load environment variables from .env file
+python-dotenv>=1.0.0
+
+# Text processing for chunking documents
+tiktoken>=0.5.0
